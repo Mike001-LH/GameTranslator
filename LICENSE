@@ -1,0 +1,43 @@
+# License Notice
+
+This repository contains two distinct licensing scopes:
+
+---
+
+## 1. `fontload-native/` — MIT License
+
+All source files inside the `fontload-native/` directory (`gt_font.c`, `launcher.c`, `winmm_proxy.c`, `gen_winmm.py`, `build.sh`, `selftest.c`, `.def`, `.S`, `.h`) are licensed under the **MIT License**:
+
+```text
+MIT License
+
+Copyright (c) 2026 GameTranslator Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+## 2. GameTranslator Prebuilt Releases — All Rights Reserved (Freeware Beta)
+
+The compiled GameTranslator desktop application binaries distributed under GitHub Releases (macOS `.app` and Windows `.exe` bundles) are provided **free of charge for personal, non-commercial use**.
+
+- You may download, use, and share links to the official GitHub Releases page.
+- You may **not** repackage, rebrand, resell, or redistribute modified copies of the GameTranslator application binaries without explicit written permission from the author.
+- All third-party open-source fonts and libraries bundled with GameTranslator remain under their respective open-source licenses (see `THIRD_PARTY_LICENSES.md`).
